@@ -39,7 +39,7 @@ func main() {
 		Action:  openMenu,
 		UIEvent: handleEvent,
 	}); err != nil {
-		fmt.Fprintln(os.Stderr, err)
+		fmt.Fprintln(os.Stderr, "[ERROR]", err)
 		os.Exit(1)
 	}
 }
